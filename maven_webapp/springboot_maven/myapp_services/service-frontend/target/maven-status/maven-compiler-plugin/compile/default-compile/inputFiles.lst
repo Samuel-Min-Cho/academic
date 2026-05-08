@@ -1,0 +1,12 @@
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/FrontendApplication.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/business/Business.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/business/XMLParser.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/config/AppConfig.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/config/WebConfig.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/frontend/Authenticate.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/frontend/FrontEnd.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/helper/Event.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/helper/EventsXML.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/helper/Friend.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/helper/FriendXML.java
+/home/samuel-cho/shared/academic/maven_webapp/springboot_maven/myapp_services/service-frontend/src/main/java/myapp/frontEnd/helper/Item.java

@@ -1,0 +1,9 @@
+myapp/reInviteFriends/ReInviteApplication.class
+myapp/reInviteFriends/Endpoint/MyAppServletContextListener$1.class
+myapp/reInviteFriends/Persistence/Friend_Invited_CRUD.class
+myapp/reInviteFriends/Business/ReInviteFriend.class
+myapp/reInviteFriends/Business/Messaging.class
+myapp/reInviteFriends/Helper/ReInvited.class
+myapp/reInviteFriends/Persistence/Friend_ReInvited_CRUD.class
+myapp/reInviteFriends/Endpoint/HoldResource.class
+myapp/reInviteFriends/Endpoint/MyAppServletContextListener.class

@@ -1,0 +1,114 @@
+version: '3.8'
+
+services:
+  # ── MySQL ──────────────────────────────────────────────────
+  mysql:
+    build:
+      context: ./mysql
+      dockerfile: sql.dockerfile
+    container_name: lms-mysql
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: student
+      MYSQL_DATABASE: LMS
+    volumes:
+      - lms-data:/var/lib/mysql
+      - ./mysql/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - myapp-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-pstudent"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+
+    # ── Frontend ───────────────────────────────────────────────
+  service-frontend:
+    build:
+      context: ./service-frontend
+      dockerfile: frontend.dockerfile
+    container_name: service-frontend
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/LMS?zeroDateTimeBehavior=CONVERT_TO_NULL
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: student
+      SERVICE_SEARCH: http://service-search:8082/search
+      SERVICE_INVITE: http://service-invite:8083/invite
+      SERVICE_REINVITE: http://service-reinvite:8084/reinvite
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - myapp-network
+    restart: on-failure
+
+    # ── Search ─────────────────────────────────────────────────
+  service-search:
+    build:
+      context: ./service-search
+      dockerfile: search.dockerfile
+    container_name: service-search
+    ports:
+      - "8082:8082"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/LMS?zeroDateTimeBehavior=CONVERT_TO_NULL
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: student
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - myapp-network
+    restart: on-failure
+
+    # ── Invite ─────────────────────────────────────────────────
+  service-invite:
+    build:
+      context: ./service-invite
+      dockerfile: invite.dockerfile
+    container_name: service-invite
+    ports:
+      - "8083:8083"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/LMS?zeroDateTimeBehavior=CONVERT_TO_NULL
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: student
+      KUBEMQ_ADDRESS: kubemq:50000
+      KUBEMQ_CLIENT_ID: invite-event
+      KUBEMQ_CHANNEL_NAME: invite_event_channel
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - myapp-network
+    restart: on-failure
+
+    # ── ReInvite ───────────────────────────────────────────────
+  service-reinvite:
+    build:
+      context: ./service-reinvite
+      dockerfile: reinvite.dockerfile
+    container_name: service-reinvite
+    ports:
+      - "8084:8084"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/LMS?zeroDateTimeBehavior=CONVERT_TO_NULL
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: student
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - myapp-network
+    restart: on-failure
+
+volumes:
+  lms-data:
+
+networks:
+  myapp-network:
+    driver: bridge

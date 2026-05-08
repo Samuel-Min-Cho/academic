@@ -1,0 +1,426 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.maven_webapp:my-webapp >---------------------
+[INFO] Building my-webapp Maven Webapp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ my-webapp ---
+[INFO] Deleting /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ my-webapp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ my-webapp ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 33 source files with javac [debug target 1.8] to target/classes
+[INFO] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/SearchEvent/business/SearchBusiness.java: Some input files use unchecked or unsafe operations.
+[INFO] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/SearchEvent/business/SearchBusiness.java: Recompile with -Xlint:unchecked for details.
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] bootstrap class path is not set in conjunction with -source 8
+  not setting the bootstrap class path may lead to class files that cannot run on JDK 8
+    --release 8 is recommended instead of -source 8 -target 1.8 because it sets the bootstrap class path automatically
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] 4 warnings 
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/SearchEvent/endpoint/ApplicationConfig.java:[20,13] package javax.ws.rs does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[8,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[9,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[10,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[16,2] cannot find symbol
+  symbol: class XmlRootElement
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[17,2] cannot find symbol
+  symbol: class XmlAccessorType
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[10,27] package jakarta.xml.parsers does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[11,27] package jakarta.xml.parsers does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[8,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[9,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[10,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[11,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[12,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[13,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[14,26] package io.jsonwebtoken.io does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[15,32] package io.jsonwebtoken.security does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[24,29] package jakarta.crypto does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[24,1] static import only from classes and interfaces
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[25,22] package jakarta.crypto does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[26,27] package jakarta.crypto.spec does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[35,5] cannot find symbol
+  symbol:   class SignatureAlgorithm
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[20,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[21,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[22,34] package jakarta.servlet.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[23,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[24,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[25,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[26,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[33,31] cannot find symbol
+  symbol: class HttpServlet
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[32,2] cannot find symbol
+  symbol: class WebServlet
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[51,55] cannot find symbol
+  symbol:   class HttpServletRequest
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[85,35] cannot find symbol
+  symbol:   class HttpServletRequest
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[85,63] cannot find symbol
+  symbol:   class HttpServletResponse
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[86,20] cannot find symbol
+  symbol:   class ServletException
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[161,26] cannot find symbol
+  symbol:   class HttpServletRequest
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[161,54] cannot find symbol
+  symbol:   class HttpServletResponse
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[162,20] cannot find symbol
+  symbol:   class ServletException
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[175,27] cannot find symbol
+  symbol:   class HttpServletRequest
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[175,55] cannot find symbol
+  symbol:   class HttpServletResponse
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[176,20] cannot find symbol
+  symbol:   class ServletException
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/InviteFriend.java:[15,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/InviteFriend.java:[35,104] cannot find symbol
+  symbol:   class ServerAddressNotSuppliedException
+  location: class inviteFriends.Business.InviteFriend
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[8,23] package jakarta.net.ssl does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[12,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[13,27] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[14,27] package io.kubemq.sdk.tools does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/ApplicationConfig.java:[16,13] package javax.ws.rs does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/HoldResource.java:[11,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/HoldResource.java:[84,147] cannot find symbol
+  symbol:   class ServerAddressNotSuppliedException
+  location: class inviteFriends.Endpoint.HoldResource
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[12,20] package io.grpc.stub does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[13,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[14,27] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[15,27] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[16,34] package io.kubemq.sdk.subscription does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[17,34] package io.kubemq.sdk.subscription does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[18,34] package io.kubemq.sdk.subscription does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[19,27] package io.kubemq.sdk.tools does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[26,23] package jakarta.net.ssl does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[34,68] cannot find symbol
+  symbol:   class SSLException
+  location: class reInviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[34,82] cannot find symbol
+  symbol:   class ServerAddressNotSuppliedException
+  location: class reInviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/ApplicationConfig.java:[16,13] package javax.ws.rs does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[10,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[16,23] package jakarta.net.ssl does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[17,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[18,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[25,27] cannot find symbol
+  symbol: class ServletContextListener
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[28,34] cannot find symbol
+  symbol:   class ServletContextEvent
+  location: class reInviteFriends.Endpoint.MyAppServletContextListener
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[33,36] cannot find symbol
+  symbol:   class ServletContextEvent
+  location: class reInviteFriends.Endpoint.MyAppServletContextListener
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[17,18] cannot find symbol
+  symbol: variable XmlAccessType
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[31,13] cannot find symbol
+  symbol:   class DocumentBuilderFactory
+  location: class frontEnd.business.XMLParser
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[31,46] cannot find symbol
+  symbol:   variable DocumentBuilderFactory
+  location: class frontEnd.business.XMLParser
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[32,13] cannot find symbol
+  symbol:   class DocumentBuilder
+  location: class frontEnd.business.XMLParser
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[41,30] cannot find symbol
+  symbol:   variable SignatureAlgorithm
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[43,32] package Encoders does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[53,30] cannot find symbol
+  symbol:   class SecretKeySpec
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[56,9] cannot find symbol
+  symbol:   class JwtBuilder
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[57,19] cannot find symbol
+  symbol:   variable Jwts
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[77,9] cannot find symbol
+  symbol:   class Jws
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[77,13] cannot find symbol
+  symbol:   class Claims
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[81,19] cannot find symbol
+  symbol:   variable Jwts
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[90,18] cannot find symbol
+  symbol:   class JwtException
+  location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[52,9] cannot find symbol
+  symbol:   class Cookie
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[57,18] cannot find symbol
+  symbol:   class Cookie
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[101,21] cannot find symbol
+  symbol:   class Cookie
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[101,44] cannot find symbol
+  symbol:   class Cookie
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[103,21] cannot find symbol
+  symbol:   class RequestDispatcher
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[119,21] cannot find symbol
+  symbol:   class RequestDispatcher
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[127,21] cannot find symbol
+  symbol:   class RequestDispatcher
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[140,17] cannot find symbol
+  symbol:   class RequestDispatcher
+  location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[160,5] method does not override or implement a method from a supertype
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[174,5] method does not override or implement a method from a supertype
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[185,5] method does not override or implement a method from a supertype
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[27,28] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[27,70] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[31,9] cannot find symbol
+  symbol:   class Event
+  location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[31,27] cannot find symbol
+  symbol:   class Event
+  location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[32,23] cannot find symbol
+  symbol:   variable Converter
+  location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[36,18] cannot find symbol
+  symbol:   class SSLException
+  location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[39,18] cannot find symbol
+  symbol:   class ServerAddressNotSuppliedException
+  location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/ApplicationConfig.java:[32,31] package Endpoint does not exist
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.655 s
+[INFO] Finished at: 2025-12-17T04:43:35-05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project my-webapp: Compilation failure: Compilation failure: 
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/SearchEvent/endpoint/ApplicationConfig.java:[20,13] package javax.ws.rs does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[8,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[9,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[10,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[16,2] cannot find symbol
+[ERROR]   symbol: class XmlRootElement
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[17,2] cannot find symbol
+[ERROR]   symbol: class XmlAccessorType
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[10,27] package jakarta.xml.parsers does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[11,27] package jakarta.xml.parsers does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[8,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[9,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[10,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[11,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[12,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[13,23] package io.jsonwebtoken does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[14,26] package io.jsonwebtoken.io does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[15,32] package io.jsonwebtoken.security does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[24,29] package jakarta.crypto does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[24,1] static import only from classes and interfaces
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[25,22] package jakarta.crypto does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[26,27] package jakarta.crypto.spec does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[35,5] cannot find symbol
+[ERROR]   symbol:   class SignatureAlgorithm
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[20,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[21,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[22,34] package jakarta.servlet.annotation does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[23,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[24,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[25,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[26,28] package jakarta.servlet.http does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[33,31] cannot find symbol
+[ERROR]   symbol: class HttpServlet
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[32,2] cannot find symbol
+[ERROR]   symbol: class WebServlet
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[51,55] cannot find symbol
+[ERROR]   symbol:   class HttpServletRequest
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[85,35] cannot find symbol
+[ERROR]   symbol:   class HttpServletRequest
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[85,63] cannot find symbol
+[ERROR]   symbol:   class HttpServletResponse
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[86,20] cannot find symbol
+[ERROR]   symbol:   class ServletException
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[161,26] cannot find symbol
+[ERROR]   symbol:   class HttpServletRequest
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[161,54] cannot find symbol
+[ERROR]   symbol:   class HttpServletResponse
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[162,20] cannot find symbol
+[ERROR]   symbol:   class ServletException
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[175,27] cannot find symbol
+[ERROR]   symbol:   class HttpServletRequest
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[175,55] cannot find symbol
+[ERROR]   symbol:   class HttpServletResponse
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[176,20] cannot find symbol
+[ERROR]   symbol:   class ServletException
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/InviteFriend.java:[15,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/InviteFriend.java:[35,104] cannot find symbol
+[ERROR]   symbol:   class ServerAddressNotSuppliedException
+[ERROR]   location: class inviteFriends.Business.InviteFriend
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[8,23] package jakarta.net.ssl does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[12,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[13,27] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[14,27] package io.kubemq.sdk.tools does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/ApplicationConfig.java:[16,13] package javax.ws.rs does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/HoldResource.java:[11,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/HoldResource.java:[84,147] cannot find symbol
+[ERROR]   symbol:   class ServerAddressNotSuppliedException
+[ERROR]   location: class inviteFriends.Endpoint.HoldResource
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[12,20] package io.grpc.stub does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[13,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[14,27] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[15,27] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[16,34] package io.kubemq.sdk.subscription does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[17,34] package io.kubemq.sdk.subscription does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[18,34] package io.kubemq.sdk.subscription does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[19,27] package io.kubemq.sdk.tools does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[26,23] package jakarta.net.ssl does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[34,68] cannot find symbol
+[ERROR]   symbol:   class SSLException
+[ERROR]   location: class reInviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Business/Messaging.java:[34,82] cannot find symbol
+[ERROR]   symbol:   class ServerAddressNotSuppliedException
+[ERROR]   location: class reInviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/ApplicationConfig.java:[16,13] package javax.ws.rs does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[10,27] package io.kubemq.sdk.basic does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[16,23] package jakarta.net.ssl does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[17,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[18,23] package jakarta.servlet does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[25,27] cannot find symbol
+[ERROR]   symbol: class ServletContextListener
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[28,34] cannot find symbol
+[ERROR]   symbol:   class ServletContextEvent
+[ERROR]   location: class reInviteFriends.Endpoint.MyAppServletContextListener
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/reInviteFriends/Endpoint/MyAppServletContextListener.java:[33,36] cannot find symbol
+[ERROR]   symbol:   class ServletContextEvent
+[ERROR]   location: class reInviteFriends.Endpoint.MyAppServletContextListener
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/helper/FriendXML.java:[17,18] cannot find symbol
+[ERROR]   symbol: variable XmlAccessType
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[31,13] cannot find symbol
+[ERROR]   symbol:   class DocumentBuilderFactory
+[ERROR]   location: class frontEnd.business.XMLParser
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[31,46] cannot find symbol
+[ERROR]   symbol:   variable DocumentBuilderFactory
+[ERROR]   location: class frontEnd.business.XMLParser
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/business/XMLParser.java:[32,13] cannot find symbol
+[ERROR]   symbol:   class DocumentBuilder
+[ERROR]   location: class frontEnd.business.XMLParser
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[41,30] cannot find symbol
+[ERROR]   symbol:   variable SignatureAlgorithm
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[43,32] package Encoders does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[53,30] cannot find symbol
+[ERROR]   symbol:   class SecretKeySpec
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[56,9] cannot find symbol
+[ERROR]   symbol:   class JwtBuilder
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[57,19] cannot find symbol
+[ERROR]   symbol:   variable Jwts
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[77,9] cannot find symbol
+[ERROR]   symbol:   class Jws
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[77,13] cannot find symbol
+[ERROR]   symbol:   class Claims
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[81,19] cannot find symbol
+[ERROR]   symbol:   variable Jwts
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/Authenticate.java:[90,18] cannot find symbol
+[ERROR]   symbol:   class JwtException
+[ERROR]   location: class frontEnd.frontend.Authenticate
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[52,9] cannot find symbol
+[ERROR]   symbol:   class Cookie
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[57,18] cannot find symbol
+[ERROR]   symbol:   class Cookie
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[101,21] cannot find symbol
+[ERROR]   symbol:   class Cookie
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[101,44] cannot find symbol
+[ERROR]   symbol:   class Cookie
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[103,21] cannot find symbol
+[ERROR]   symbol:   class RequestDispatcher
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[119,21] cannot find symbol
+[ERROR]   symbol:   class RequestDispatcher
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[127,21] cannot find symbol
+[ERROR]   symbol:   class RequestDispatcher
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[140,17] cannot find symbol
+[ERROR]   symbol:   class RequestDispatcher
+[ERROR]   location: class frontEnd.frontend.FrontEnd
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[160,5] method does not override or implement a method from a supertype
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[174,5] method does not override or implement a method from a supertype
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/frontEnd/frontend/FrontEnd.java:[185,5] method does not override or implement a method from a supertype
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[27,28] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[27,70] package io.kubemq.sdk.event does not exist
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[31,9] cannot find symbol
+[ERROR]   symbol:   class Event
+[ERROR]   location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[31,27] cannot find symbol
+[ERROR]   symbol:   class Event
+[ERROR]   location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[32,23] cannot find symbol
+[ERROR]   symbol:   variable Converter
+[ERROR]   location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[36,18] cannot find symbol
+[ERROR]   symbol:   class SSLException
+[ERROR]   location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Business/Messaging.java:[39,18] cannot find symbol
+[ERROR]   symbol:   class ServerAddressNotSuppliedException
+[ERROR]   location: class inviteFriends.Business.Messaging
+[ERROR] /Users/samuelcho/Desktop/notes/academic/locals/maven_webapp_local/my-webapp/src/main/java/inviteFriends/Endpoint/ApplicationConfig.java:[32,31] package Endpoint does not exist
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

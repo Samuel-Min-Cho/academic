@@ -1,0 +1,10 @@
+myapp/SearchEvent/persistence/Event_CRUD.class
+myapp/SearchEvent/persistence/Friend_CRUD.class
+myapp/SearchEvent/helper/Event.class
+myapp/SearchEvent/helper/EventsXML.class
+myapp/SearchEvent/persistence/Item_CRUD.class
+myapp/SearchEvent/SearchApplication.class
+myapp/SearchEvent/helper/Friend.class
+myapp/SearchEvent/business/SearchBusiness.class
+myapp/SearchEvent/endpoint/SearchResource.class
+myapp/SearchEvent/helper/Item.class

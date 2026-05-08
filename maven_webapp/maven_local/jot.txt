@@ -1,0 +1,13 @@
+case search -> retreiveServiceFromBackend -> Business.getServices (query, token, hiddenparam) -> WebTarget /websource/search/query -> ApplicationConfig.java (webresources) -> getClasses -> addRestResourceClasses -> SearchResources.java @path Search -> @Get -> SearchBusiness.java -> Event_CRUD.searchForEvents(query) -> SQL getCon -> 
+
+
+
+init.sql 
+yaml file
+docker-compose up -d // run in background 
+
+TODO 
+- SQL setup: Yaml & Docker 
+- Run Local
+
+

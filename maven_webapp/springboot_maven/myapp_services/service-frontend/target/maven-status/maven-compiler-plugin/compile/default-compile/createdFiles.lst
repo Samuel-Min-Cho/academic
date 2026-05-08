@@ -1,0 +1,12 @@
+myapp/frontEnd/helper/Item.class
+myapp/frontEnd/config/WebConfig.class
+myapp/frontEnd/frontend/FrontEnd.class
+myapp/frontEnd/business/Business.class
+myapp/frontEnd/frontend/Authenticate.class
+myapp/frontEnd/helper/Event.class
+myapp/frontEnd/FrontendApplication.class
+myapp/frontEnd/helper/Friend.class
+myapp/frontEnd/config/AppConfig.class
+myapp/frontEnd/business/XMLParser.class
+myapp/frontEnd/helper/FriendXML.class
+myapp/frontEnd/helper/EventsXML.class

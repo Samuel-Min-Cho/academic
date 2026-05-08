@@ -1,0 +1,9 @@
+myapp/inviteFriends/Helper/Item.class
+myapp/inviteFriends/Persistence/Item_Invited_CRUD.class
+myapp/inviteFriends/Helper/Friend.class
+myapp/inviteFriends/Business/InviteBusiness.class
+myapp/inviteFriends/InviteApplication.class
+myapp/inviteFriends/Business/Messaging.class
+myapp/inviteFriends/Endpoint/InviteResource.class
+myapp/inviteFriends/Persistence/Friend_Invited_CRUD.class
+myapp/inviteFriends/Helper/FriendsXML.class
