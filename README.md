@@ -6,12 +6,15 @@
     - CNN binary classification + easyOCR on Jupyterlab 
     - tensorflow.keras 
     - sklearn
-
+    - python virtual env (jupyter-venv)   
+    
 # likeBitcoin
     - Decentralized P2P Network
     - Simplified blockchain cryptocurrency application 
     - React + Vita frontend 
     - python web server (uvicorn + Axios + fast.api) backend 
+    - python virtual env (venv) backend 
+    - Kafka + zookeeper + gRPC + PostgreSQL containers 
     - Azure Web App + Azure Kubernetes Services deployment  
     
 # Maven_webapp 
