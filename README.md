@@ -22,6 +22,6 @@
 # NotifyMe
     - Custom Google Map 
     - non-linear Random Forest / CNN  
-    - React Native + node js package m Frontend 
+    - React Native + npm package manager Frontend 
     - node.js (node.js + express) & python web sever (fastapi + uvicorn + axios) backend 
     - Azure Web App + Azure Kubernetes Services deployment 
